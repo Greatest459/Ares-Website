@@ -135,6 +135,128 @@ export const TEAM_MEMBERS: TeamMember[] = [
   },
 ];
 
+export type SponsorBenefitIcon =
+  | 'receipt'
+  | 'social'
+  | 'banner'
+  | 'apparel'
+  | 'website'
+  | 'robot';
+
+export interface SponsorBenefit {
+  id: string;
+  icon: SponsorBenefitIcon;
+  title: string;
+  description: string;
+}
+
+export type SponsorshipTierId = 'bronze' | 'silver' | 'gold' | 'diamond';
+
+export interface SponsorshipTier {
+  id: SponsorshipTierId;
+  name: string;
+  priceRange: string;
+  tagline: string;
+  accentColor: string;
+  featured?: boolean;
+  apparelSpace: string;
+  socialMediaPost: string;
+  bannerSpace: string;
+  websiteSpace: string;
+  robotSticker: boolean;
+}
+
+export const SPONSOR_BENEFITS: SponsorBenefit[] = [
+  {
+    id: 'tax-receipt',
+    icon: 'receipt',
+    title: 'Tax Receipt Provided*',
+    description: 'Official donation receipt provided upon request by email.',
+  },
+  {
+    id: 'social-media',
+    icon: 'social',
+    title: 'Social Media Promotion',
+    description: 'Promotional sponsor features shared on @23438.ares.',
+  },
+  {
+    id: 'banner',
+    icon: 'banner',
+    title: 'Team Banner Placement',
+    description: 'Your logo displayed on our pit banner at competitions.',
+  },
+  {
+    id: 'apparel',
+    icon: 'apparel',
+    title: 'Team Apparel Recognition',
+    description: 'Your logo printed on the back of official team shirts.',
+  },
+  {
+    id: 'website',
+    icon: 'website',
+    title: 'Website Visibility',
+    description: 'Your brand featured directly on the ARES 23438 site.',
+  },
+  {
+    id: 'robot',
+    icon: 'robot',
+    title: 'Robot Branding',
+    description: 'Custom sponsor sticker mounted right on our competition robot.',
+  },
+];
+
+export const SPONSORSHIP_TIERS: SponsorshipTier[] = [
+  {
+    id: 'bronze',
+    name: 'Bronze',
+    priceRange: '$50 – $149',
+    tagline: 'Community & local supporter',
+    accentColor: '#E09664',
+    apparelSpace: '2" × 2"',
+    socialMediaPost: 'Logo in sponsors post',
+    bannerSpace: '4" × 4"',
+    websiteSpace: 'Small logo',
+    robotSticker: false,
+  },
+  {
+    id: 'silver',
+    name: 'Silver',
+    priceRange: '$150 – $349',
+    tagline: 'Growing robotics partner',
+    accentColor: '#DDD7CE',
+    apparelSpace: '3" × 3"',
+    socialMediaPost: 'Dedicated slide in sponsors post',
+    bannerSpace: '6" × 6"',
+    websiteSpace: 'Medium logo',
+    robotSticker: true,
+  },
+  {
+    id: 'gold',
+    name: 'Gold',
+    priceRange: '$350 – $699',
+    tagline: 'Featured season sponsor',
+    accentColor: '#FFD84D',
+    featured: true,
+    apparelSpace: '4" × 4"',
+    socialMediaPost: 'Dedicated post',
+    bannerSpace: '8" × 8"',
+    websiteSpace: 'Large logo',
+    robotSticker: true,
+  },
+  {
+    id: 'diamond',
+    name: 'Diamond',
+    priceRange: '$700+',
+    tagline: 'Flagship engineering partner',
+    accentColor: '#FAF3E8',
+    apparelSpace: '5" × 5"',
+    socialMediaPost: 'Dedicated post + video',
+    bannerSpace: '10" × 10"',
+    websiteSpace: 'Logo + company description',
+    robotSticker: true,
+  },
+];
+
 /**
  * Editable Sponsorship section copy & contact channels.
  * Update contactEmail when your team inbox is ready.
@@ -146,23 +268,15 @@ export const SPONSORSHIP_CONTENT = {
   instagramUrl: 'https://www.instagram.com/23438.ares/',
   intro:
     'Designing, machining, wiring, and competing with a reliable FTC robot takes far more than student hours—every mechanical revision, spare part, sensor, and tournament entry carries real cost. Direct sponsorships and donated resources let our 15 students iterate faster, test under real match conditions, and focus on engineering instead of rationing hardware.',
-  impactAreas: [
-    {
-      title: 'Mechanical Parts & Rapid Prototyping',
-      detail:
-        'Fundraised support pays for structural aluminum channel, custom 3D-printing filament, surgical tubing, high-torque motors, gears, and replacement wheels so our builders can test bold mechanisms and fix broken parts quickly.',
-    },
-    {
-      title: 'Electronics, Sensors & Match Readiness',
-      detail:
-        'Reliable competition performance depends on backup batteries, chargers, REV hubs, encoders, vision cameras, and clean wiring harnesses—keeping ARES 23438 consistent for our alliance partners from qualification through playoffs.',
-    },
-    {
-      title: 'Registration, Field Elements & Workshop Resources',
-      detail:
-        'Contributions help cover official tournament fees, practice game elements, safety equipment, and donated workshop tooling or CNC machining access that turn student CAD models into precision hardware.',
-    },
-  ],
+  benefitsHeading: 'Sponsor Benefits',
+  benefitsIntro:
+    'Supporting ARES 23438 puts your organization in front of students, families, engineers, and the NYC robotics community across every competition and outreach event.',
+  taxReceiptFootnote:
+    "*Need a tax receipt? Just let us know in your email and we'll provide one for your donation.",
+  tableHeading: 'Sponsorship Packages',
+  tableSubheading:
+    'Suggested contribution tiers scaled for a rookie FTC team—or build a completely custom arrangement below.',
+  customOfferHeading: 'Support Our Team!',
   customOfferNote:
-    'We intentionally do not offer fixed sponsorship packages or preset pricing tiers. Every company supports STEM in its own way—whether through monetary funding, hardware and raw materials, machining time, or mentorship. Reach out directly with your offer via Gmail or Instagram.',
+    'Every contribution helps us buy parts, attend competitions, and give more students hands-on experience in STEM. Thank you for supporting ARES!',
 };
