@@ -141,7 +141,7 @@ export const TEAM_MEMBERS: TeamMember[] = [
  */
 export const SPONSORSHIP_CONTENT = {
   heading: 'Why Sponsorships Will Benefit Us As a Team',
-  contactEmail: 'ftcares23438@gmail.com',
+  contactEmail: 'Aresftc23438@gmail.com',
   instagramHandle: '@23438.ares',
   instagramUrl: 'https://www.instagram.com/23438.ares/',
   intro:
