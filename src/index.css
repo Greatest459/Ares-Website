@@ -1,0 +1,634 @@
+@import "tailwindcss";
+
+/* Self-hosted display (Dalek Pinpoint Greek) & UI faces */
+@font-face {
+  font-family: "Dalek Pinpoint";
+  font-style: normal;
+  font-weight: 400 900;
+  font-display: swap;
+  src: url("/fonts/DalekPinpointBold.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "Cinzel";
+  font-style: normal;
+  font-weight: 400 900;
+  font-display: swap;
+  src: url("/fonts/cinzel-latin-ext.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+@font-face {
+  font-family: "Cinzel";
+  font-style: normal;
+  font-weight: 400 900;
+  font-display: swap;
+  src: url("/fonts/cinzel-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: "Archivo";
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("/fonts/archivo-latin-ext.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+@font-face {
+  font-family: "Archivo";
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("/fonts/archivo-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: "Author";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/fonts/author-400.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Author";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("/fonts/author-500.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Author";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("/fonts/author-600.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Author";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("/fonts/author-700.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Cabinet Grotesk";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("/fonts/cabinet-grotesk-700.woff2") format("woff2");
+}
+
+:root {
+  --font-display: "Dalek Pinpoint", "Cinzel", Georgia, "Times New Roman", serif;
+  --font-sans: "Author", "Archivo", system-ui, -apple-system, sans-serif;
+
+  /* Easing & motion tokens */
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-enter: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
+  --ease-drawer: cubic-bezier(0.32, 0.72, 0, 1);
+
+  /* Cyber-Obsidian Arena */
+  --bg-void: #070606;
+  --bg-surface: #110D0C;
+  --bg-elevated: #1A1311;
+  --bg-inset: #0B0807;
+
+  --border-subtle: rgba(255, 120, 40, 0.16);
+  --border-strong: rgba(255, 138, 48, 0.34);
+  --border-gold: rgba(255, 208, 38, 0.48);
+
+  --ink-primary: #FAF3E8;
+  --ink-secondary: #CDBEA9;
+  --ink-muted: #9E8E7D;
+
+  /* Cyber ARES Red, Orange & Yellow palette */
+  --ares-red: #FF3322;
+  --ares-red-soft: rgba(255, 51, 34, 0.16);
+  --ares-orange: #FF6B1A;
+  --ares-orange-soft: rgba(255, 107, 26, 0.16);
+  --ares-gold: #FFD026;
+  --ares-gold-soft: rgba(255, 208, 38, 0.15);
+
+  /* High-contrast text accents on dark cyber surface */
+  --accent-red-text: #FF6452;
+  --accent-orange-text: #FF9248;
+  --accent-gold-text: #FFD84D;
+  --ink-on-gold: #070606;
+  --ink-on-gold-muted: rgba(7, 6, 6, 0.78);
+
+  /* Topbar matches Topbar.png reference */
+  --topbar-bg: rgba(7, 6, 6, 0.92);
+  --topbar-border: rgba(255, 107, 26, 0.24);
+
+  /* Directional plate shadow + subtle cyber ember edge */
+  --shadow-plate:
+    0 20px 44px -16px rgba(0, 0, 0, 0.85),
+    0 4px 16px -4px rgba(0, 0, 0, 0.6),
+    inset 0 1px 0 rgba(255, 208, 38, 0.08);
+
+  color-scheme: dark;
+}
+
+@layer base {
+  html {
+    background-color: var(--bg-void);
+    color: var(--ink-primary);
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+
+  body {
+    margin: 0;
+    background-color: var(--bg-void);
+    color: var(--ink-primary);
+    overflow-x: clip;
+    caret-color: var(--ares-orange);
+  }
+
+  ::selection {
+    background-color: var(--ares-red);
+    color: #FFFDF8;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--ares-gold);
+    outline-offset: 3px;
+  }
+
+  a {
+    text-underline-offset: 4px;
+  }
+
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-display);
+  }
+}
+
+/* Custom cyber scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-void);
+}
+
+::-webkit-scrollbar-thumb {
+  background: color-mix(in srgb, var(--ares-orange) 52%, var(--bg-elevated));
+  border: 2px solid var(--bg-void);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--ares-orange);
+}
+
+/* Typography utilities */
+.font-greek {
+  font-family: var(--font-display);
+  text-wrap: balance;
+}
+
+.font-author {
+  font-family: "Author", var(--font-sans);
+}
+
+.font-cabinet {
+  font-family: "Cabinet Grotesk", var(--font-sans);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Cyber HUD circuit grid + subtle CRT scanlines */
+.cyber-grid-bg {
+  background-image:
+    linear-gradient(
+      to bottom,
+      rgba(255, 107, 26, 0.03) 1px,
+      transparent 1px
+    ),
+    radial-gradient(rgba(255, 208, 38, 0.14) 1px, transparent 1px),
+    linear-gradient(to right, rgba(255, 51, 34, 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 51, 34, 0.05) 1px, transparent 1px);
+  background-size:
+    100% 4px,
+    32px 32px,
+    96px 96px,
+    96px 96px;
+}
+
+/* Secondary cyber HUD matrix surface */
+.cyber-mesh-bg {
+  background-image:
+    linear-gradient(to right, rgba(255, 138, 48, 0.065) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 138, 48, 0.065) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+/* Angular 45-degree cyber-cut corner utility */
+.cyber-chamfer {
+  clip-path: polygon(
+    0 12px,
+    12px 0,
+    100% 0,
+    100% calc(100% - 12px),
+    calc(100% - 12px) 100%,
+    0 100%
+  );
+}
+
+.cyber-chamfer-sm {
+  clip-path: polygon(
+    0 8px,
+    8px 0,
+    100% 0,
+    100% calc(100% - 8px),
+    calc(100% - 8px) 100%,
+    0 100%
+  );
+}
+
+/* Static fallback obsidian-forge atmosphere behind Intro canvas */
+.hero-forge-ground {
+  background-color: var(--bg-void);
+  background-image:
+    radial-gradient(
+      ellipse 72% 42% at 50% 82%,
+      rgba(255, 84, 24, 0.12) 0%,
+      rgba(160, 22, 14, 0.05) 45%,
+      transparent 78%
+    ),
+    radial-gradient(
+      circle 260px at 50% 25%,
+      rgba(255, 51, 34, 0.08) 0%,
+      transparent 72%
+    );
+}
+
+.hero-word-mask {
+  overflow: hidden;
+  vertical-align: bottom;
+}
+
+/* Compositor-only cyber telemetry & refined Intro entrance keyframes */
+@keyframes cyber-arrow-signal {
+  from {
+    stroke-dashoffset: 180;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+@keyframes hero-stage-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes hero-crest-enter {
+  from {
+    opacity: 0;
+    transform: scale(0.92) translate3d(0, 10px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1) translate3d(0, 0, 0);
+  }
+}
+
+@keyframes hero-word-reveal {
+  from {
+    opacity: 0.001;
+    transform: translate3d(0, 105%, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes hero-rule-draw {
+  from {
+    opacity: 0;
+    transform: scaleX(0);
+  }
+  to {
+    opacity: 1;
+    transform: scaleX(1);
+  }
+}
+
+@keyframes hero-rise {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 12px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes hero-fade-only {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.cyber-arrow-pulse {
+  stroke-dasharray: 14 166;
+  animation: cyber-arrow-signal 3.4s linear infinite;
+}
+
+.hero-enter-stage {
+  animation: hero-stage-in 880ms var(--ease-enter) both;
+}
+
+.hero-enter-crest {
+  animation: hero-crest-enter 560ms var(--ease-enter) 40ms both;
+}
+
+.hero-word-primary {
+  animation: hero-word-reveal 640ms var(--ease-enter) 95ms both;
+}
+
+.hero-word-number {
+  animation: hero-word-reveal 640ms var(--ease-enter) 170ms both;
+}
+
+.hero-enter-rule {
+  transform-origin: center;
+  animation: hero-rule-draw 540ms var(--ease-enter) 230ms both;
+}
+
+.hero-enter-copy {
+  animation: hero-rise 480ms var(--ease-enter) 265ms both;
+}
+
+.hero-enter-actions {
+  animation: hero-rise 440ms var(--ease-enter) 330ms both;
+}
+
+.hero-enter-rail {
+  animation: hero-fade-only 440ms var(--ease-enter) 370ms both;
+}
+
+/* Interruptible mobile navigation sheet (origin-aware, click-through on close) */
+.mobile-nav-sheet {
+  transform-origin: top center;
+  opacity: 0;
+  transform: translate3d(0, -10px, 0) scale(0.985);
+  pointer-events: none;
+  visibility: hidden;
+  transition:
+    opacity 150ms var(--ease-out),
+    transform 160ms var(--ease-drawer),
+    visibility 0ms linear 160ms;
+}
+
+.mobile-nav-sheet[data-open="true"] {
+  opacity: 1;
+  transform: translate3d(0, 0, 0) scale(1);
+  pointer-events: auto;
+  visibility: visible;
+  transition:
+    opacity 200ms var(--ease-out),
+    transform 240ms var(--ease-drawer),
+    visibility 0ms linear 0ms;
+}
+
+/* Interruptible Gallery Lightbox (smooth reversal, instant click-through on close) */
+.gallery-lightbox {
+  opacity: 0;
+  transform: scale(0.985);
+  pointer-events: none;
+  visibility: hidden;
+  transition:
+    opacity 150ms var(--ease-out),
+    transform 160ms var(--ease-out),
+    visibility 0ms linear 160ms;
+}
+
+.gallery-lightbox[data-open="true"] {
+  opacity: 1;
+  transform: scale(1);
+  pointer-events: auto;
+  visibility: visible;
+  transition:
+    opacity 190ms var(--ease-out),
+    transform 210ms var(--ease-out),
+    visibility 0ms linear 0ms;
+}
+
+/* Desktop explicit aspect-matched interlocking bento collage placement */
+@media (min-width: 768px) {
+  .gallery-bento-tile {
+    grid-column: var(--g-col);
+    grid-row: var(--g-row);
+  }
+}
+
+/* Interruptible icon state morph (Copy <-> Check, Menu <-> X) */
+.icon-morph {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.icon-morph-layer {
+  transition:
+    opacity 160ms var(--ease-out),
+    transform 160ms var(--ease-out),
+    filter 160ms var(--ease-out);
+}
+
+.icon-morph-layer[data-visible="true"] {
+  opacity: 1;
+  transform: scale(1);
+  filter: blur(0px);
+}
+
+.icon-morph-layer[data-visible="false"] {
+  opacity: 0;
+  transform: scale(0.9);
+  filter: blur(1.5px);
+  pointer-events: none;
+}
+
+/* Crisp ARES emblem separation on obsidian */
+.ares-crest-img {
+  filter: drop-shadow(0 2px 10px rgba(0, 0, 0, 0.72));
+  transition: transform 200ms var(--ease-out);
+}
+
+/* Responsive tactile button mechanics (clean step & press, zero tacky shine sweep) */
+.ares-btn {
+  position: relative;
+  overflow: hidden;
+  transition:
+    transform 120ms var(--ease-out),
+    background-color 150ms ease,
+    border-color 150ms ease,
+    color 150ms ease,
+    box-shadow 150ms ease;
+}
+
+.ares-btn:active {
+  transform: translate3d(0, 1px, 0) scale(0.975);
+}
+
+/* Fine-pointer gated hover micro-motion (never triggers sticky hover on touch) */
+.ares-img-zoom,
+.ares-icon-tr,
+.ares-icon-nudge,
+.ares-brand-icon {
+  transition: transform 160ms var(--ease-out);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .ares-btn-step:hover {
+    transform: translate3d(0, -1px, 0);
+  }
+
+  .ares-btn-step:active {
+    transform: translate3d(0, 1px, 0) scale(0.975);
+  }
+
+  .group:hover .ares-crest-img {
+    transform: scale(1.04);
+  }
+
+  .group:hover .ares-img-zoom {
+    transform: scale(1.03);
+  }
+
+  .group:hover .ares-icon-tr {
+    transform: translate3d(2px, -2px, 0);
+  }
+
+  .group:hover .ares-icon-nudge {
+    transform: scale(1.08);
+  }
+
+  .group:hover .ares-brand-icon {
+    transform: scale(1.06);
+  }
+
+  .ares-lift-only {
+    transition: transform 180ms var(--ease-out);
+  }
+
+  .ares-lift-only:hover {
+    transform: translateY(-2px);
+  }
+
+  .ares-hover-lift {
+    transition:
+      transform 180ms var(--ease-out),
+      border-color 160ms ease,
+      box-shadow 180ms var(--ease-out);
+  }
+
+  .ares-hover-lift:hover {
+    transform: translateY(-2px);
+    border-color: var(--border-gold);
+    box-shadow:
+      0 18px 38px -14px rgba(0, 0, 0, 0.85),
+      0 0 0 1px rgba(255, 107, 26, 0.25);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cyber-arrow-pulse {
+    animation: none;
+  }
+
+  .hero-enter-stage,
+  .hero-enter-crest,
+  .hero-word-primary,
+  .hero-word-number,
+  .hero-enter-rule,
+  .hero-enter-copy,
+  .hero-enter-actions,
+  .hero-enter-rail {
+    animation: hero-fade-only 200ms ease both;
+  }
+
+  .mobile-nav-sheet,
+  .mobile-nav-sheet[data-open="true"],
+  .gallery-lightbox,
+  .gallery-lightbox[data-open="true"] {
+    transform: none;
+    transition: opacity 150ms ease, visibility 0ms linear;
+  }
+
+  .ares-btn:active,
+  .ares-btn-step:hover,
+  .ares-btn-step:active,
+  .ares-lift-only:hover,
+  .ares-hover-lift:hover,
+  .group:hover .ares-crest-img,
+  .group:hover .ares-img-zoom,
+  .group:hover .ares-icon-tr,
+  .group:hover .ares-icon-nudge,
+  .group:hover .ares-brand-icon {
+    transform: none;
+  }
+}
+
+/* Cyber HUD corner reticle brackets */
+.reticle-frame {
+  position: relative;
+}
+
+.reticle-frame::before,
+.reticle-frame::after {
+  content: "";
+  position: absolute;
+  width: 18px;
+  height: 18px;
+  pointer-events: none;
+  z-index: 15;
+}
+
+.reticle-frame::before {
+  top: -1px;
+  left: -1px;
+  border-top: 2px solid var(--ares-gold);
+  border-left: 2px solid var(--ares-gold);
+}
+
+.reticle-frame::after {
+  right: -1px;
+  bottom: -1px;
+  border-right: 2px solid var(--ares-orange);
+  border-bottom: 2px solid var(--ares-orange);
+}

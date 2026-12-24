@@ -1,0 +1,560 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-24T04:15:00Z",
+  "title": "Design System: FTC ARES 23438",
+  "extensions": {
+    "colorMeta": {
+      "ares-crimson": {
+        "role": "primary",
+        "displayName": "ARES Crimson",
+        "canonical": "#E03422",
+        "tonalRamp": [
+          "#3B110D",
+          "#631912",
+          "#932116",
+          "#C22A1B",
+          "#E03422",
+          "#EC6555",
+          "#F5A398",
+          "#FBE4E1"
+        ]
+      },
+      "ares-crimson-deep": {
+        "role": "primary",
+        "displayName": "ARES Crimson Deep",
+        "canonical": "#C62818",
+        "tonalRamp": [
+          "#350E0A",
+          "#5A160F",
+          "#851D13",
+          "#AE2316",
+          "#C62818",
+          "#DF5D50",
+          "#F09E96",
+          "#FAE3E0"
+        ]
+      },
+      "ares-crimson-text": {
+        "role": "primary",
+        "displayName": "ARES Crimson Text",
+        "canonical": "#FF6B57",
+        "tonalRamp": [
+          "#3F1713",
+          "#6B241D",
+          "#9D3429",
+          "#CF4839",
+          "#F55E4B",
+          "#FF6B57",
+          "#FFA89C",
+          "#FCE7E4"
+        ]
+      },
+      "daylight-crimson": {
+        "role": "primary",
+        "displayName": "Daylight Crimson",
+        "canonical": "#B91C1C",
+        "tonalRamp": [
+          "#330C0C",
+          "#561212",
+          "#7E1818",
+          "#A31B1B",
+          "#B91C1C",
+          "#D65A5A",
+          "#EB9D9D",
+          "#F9E3E3"
+        ]
+      },
+      "signal-orange": {
+        "role": "secondary",
+        "displayName": "Signal Orange",
+        "canonical": "#F26A1B",
+        "tonalRamp": [
+          "#3D1B09",
+          "#692D0E",
+          "#9A4213",
+          "#CB5617",
+          "#F26A1B",
+          "#F69052",
+          "#F9BE98",
+          "#FDECE0"
+        ]
+      },
+      "signal-orange-text": {
+        "role": "secondary",
+        "displayName": "Signal Orange Text",
+        "canonical": "#FF8C42",
+        "tonalRamp": [
+          "#40210E",
+          "#6E3715",
+          "#A0501E",
+          "#D26928",
+          "#F57E34",
+          "#FF8C42",
+          "#FFBC90",
+          "#FDECE0"
+        ]
+      },
+      "daylight-orange": {
+        "role": "secondary",
+        "displayName": "Daylight Orange",
+        "canonical": "#C2410C",
+        "tonalRamp": [
+          "#361407",
+          "#5C210B",
+          "#87300E",
+          "#B03C0D",
+          "#C2410C",
+          "#DD7447",
+          "#EFA98B",
+          "#FAE7DF"
+        ]
+      },
+      "attic-gold": {
+        "role": "tertiary",
+        "displayName": "Attic Gold",
+        "canonical": "#F5C518",
+        "tonalRamp": [
+          "#3A2F0A",
+          "#63500F",
+          "#937613",
+          "#C49D16",
+          "#F5C518",
+          "#F7D554",
+          "#FAE698",
+          "#FDF6DC"
+        ]
+      },
+      "attic-gold-text": {
+        "role": "tertiary",
+        "displayName": "Attic Gold Text",
+        "canonical": "#F7CE3E",
+        "tonalRamp": [
+          "#3D320E",
+          "#675516",
+          "#967B1F",
+          "#C6A328",
+          "#ECC434",
+          "#F7CE3E",
+          "#FAE38E",
+          "#FDF6DC"
+        ]
+      },
+      "daylight-ochre": {
+        "role": "tertiary",
+        "displayName": "Daylight Ochre",
+        "canonical": "#9A4307",
+        "tonalRamp": [
+          "#2E1505",
+          "#4E2307",
+          "#733207",
+          "#9A4307",
+          "#BD6122",
+          "#D98D57",
+          "#ECBC98",
+          "#F9ECE1"
+        ]
+      },
+      "obsidian-void": {
+        "role": "neutral",
+        "displayName": "Obsidian Void",
+        "canonical": "#0B0908",
+        "tonalRamp": [
+          "#0B0908",
+          "#241F1C",
+          "#3F3733",
+          "#5E544F",
+          "#80746E",
+          "#A59992",
+          "#CDC3BD",
+          "#F3EFEA"
+        ]
+      },
+      "carbon-surface": {
+        "role": "neutral",
+        "displayName": "Carbon Surface",
+        "canonical": "#14100E",
+        "tonalRamp": [
+          "#14100E",
+          "#2C2521",
+          "#473D38",
+          "#665B54",
+          "#887B73",
+          "#ACA098",
+          "#D1C8C1",
+          "#F4F0EC"
+        ]
+      },
+      "carbon-elevated": {
+        "role": "neutral",
+        "displayName": "Carbon Elevated",
+        "canonical": "#1D1714",
+        "tonalRamp": [
+          "#1D1714",
+          "#352C27",
+          "#51453E",
+          "#70625A",
+          "#91837A",
+          "#B4A79E",
+          "#D6CCC5",
+          "#F5F1ED"
+        ]
+      },
+      "carbon-inset": {
+        "role": "neutral",
+        "displayName": "Carbon Inset",
+        "canonical": "#0F0C0A",
+        "tonalRamp": [
+          "#0F0C0A",
+          "#27211E",
+          "#423934",
+          "#615750",
+          "#83776F",
+          "#A89C94",
+          "#CFC6BF",
+          "#F3EFEA"
+        ]
+      },
+      "parchment-ink": {
+        "role": "neutral",
+        "displayName": "Parchment Ink",
+        "canonical": "#F7EFE2",
+        "tonalRamp": [
+          "#2A241D",
+          "#473E33",
+          "#675B4C",
+          "#897B69",
+          "#AE9F8C",
+          "#D2C5B3",
+          "#EAE0D0",
+          "#F7EFE2"
+        ]
+      },
+      "warm-ash": {
+        "role": "neutral",
+        "displayName": "Warm Ash",
+        "canonical": "#C8B9A8",
+        "tonalRamp": [
+          "#27211C",
+          "#433931",
+          "#62554A",
+          "#837365",
+          "#A69585",
+          "#C8B9A8",
+          "#E2D8CC",
+          "#F5F0EB"
+        ]
+      },
+      "muted-bronze": {
+        "role": "neutral",
+        "displayName": "Muted Bronze",
+        "canonical": "#A49483",
+        "tonalRamp": [
+          "#25201B",
+          "#3F372E",
+          "#5C5145",
+          "#7D6F60",
+          "#A49483",
+          "#C1B3A4",
+          "#DDD4C9",
+          "#F4F0EB"
+        ]
+      },
+      "ivory-pure": {
+        "role": "neutral",
+        "displayName": "Ivory Pure",
+        "canonical": "#FFFDF8",
+        "tonalRamp": [
+          "#2B2822",
+          "#48443B",
+          "#686357",
+          "#8A8476",
+          "#AFA99B",
+          "#D3CEC3",
+          "#ECE8DF",
+          "#FFFDF8"
+        ]
+      },
+      "daylight-parchment": {
+        "role": "neutral",
+        "displayName": "Daylight Parchment",
+        "canonical": "#FAF4E8",
+        "tonalRamp": [
+          "#2C261D",
+          "#4A4032",
+          "#6B5E4B",
+          "#8E7F68",
+          "#B3A38B",
+          "#D6C9B4",
+          "#EDE4D4",
+          "#FAF4E8"
+        ]
+      },
+      "daylight-linen": {
+        "role": "neutral",
+        "displayName": "Daylight Linen",
+        "canonical": "#F2E9D9",
+        "tonalRamp": [
+          "#2A241B",
+          "#473D2F",
+          "#675A47",
+          "#8A7A63",
+          "#AE9D84",
+          "#D1C3AC",
+          "#E7DCC9",
+          "#F2E9D9"
+        ]
+      },
+      "daylight-obsidian": {
+        "role": "neutral",
+        "displayName": "Daylight Obsidian",
+        "canonical": "#1A120D",
+        "tonalRamp": [
+          "#1A120D",
+          "#33251D",
+          "#4F3C32",
+          "#6E584B",
+          "#907A6D",
+          "#B39F94",
+          "#D6C8BF",
+          "#F5EFEA"
+        ]
+      },
+      "daylight-umber": {
+        "role": "neutral",
+        "displayName": "Daylight Umber",
+        "canonical": "#4D3D32",
+        "tonalRamp": [
+          "#211914",
+          "#392C24",
+          "#4D3D32",
+          "#6E5A4C",
+          "#917C6E",
+          "#B4A296",
+          "#D7CBC3",
+          "#F5F0EC"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Scroll-splitting hero monument FTC ARES 23438 only."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Top-level section headings anchored above hairline dividers."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Topbar wordmark, sponsorship offer panel heading, and focused robot readout titles."
+      },
+      "title-compact": {
+        "displayName": "Title Compact",
+        "purpose": "Individual 15-member roster names, desktop robot subsystem callouts, and sponsorship impact rows."
+      },
+      "body-lead": {
+        "displayName": "Body Lead",
+        "purpose": "Opening narrative statements in Hero, Who We Are, and Sponsorships."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Standard descriptive paragraphs, section intros, and expanded engineering readouts."
+      },
+      "body-sm": {
+        "displayName": "Body Small",
+        "purpose": "Compact robot callout summaries, form inputs, Topbar navigation items, and mobile subsystem cards."
+      },
+      "label": {
+        "displayName": "Label / Telemetry",
+        "purpose": "Uppercase filter chips with tabular counts, stage classification tags, form labels, and action triggers."
+      }
+    },
+    "shadows": [
+      {
+        "name": "shadow-plate",
+        "value": "0 18px 40px -16px rgba(0, 0, 0, 0.72), 0 4px 12px -4px rgba(0, 0, 0, 0.45)",
+        "purpose": "Directional plate depth on dark Obsidian Arena CTAs, reticle frames, roster cards, focused robot callouts, and sponsorship composer."
+      },
+      {
+        "name": "shadow-plate-light",
+        "value": "0 18px 36px -16px rgba(34, 21, 12, 0.18), 0 4px 12px -4px rgba(34, 21, 12, 0.08)",
+        "purpose": "Warm umber-tinted plate shadow for Daylight Parchment polarity."
+      },
+      {
+        "name": "portrait-mat-inset",
+        "value": "inset 0 0 0 1px rgba(11, 9, 8, 0.22), inset 0 -18px 24px -16px rgba(11, 9, 8, 0.55)",
+        "purpose": "Interior perimeter and bottom-edge vignette anchoring white-walled student portraits into obsidian frames."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-out",
+        "value": "cubic-bezier(0.23, 1, 0.32, 1)",
+        "purpose": "Primary snappy deceleration curve for button presses, card lifts, Topbar active underline, and pin scale."
+      },
+      {
+        "name": "ease-in-out",
+        "value": "cubic-bezier(0.77, 0, 0.175, 1)",
+        "purpose": "Symmetrical easing token reserved for continuous transitions."
+      },
+      {
+        "name": "button-press",
+        "value": "transform 150ms cubic-bezier(0.23, 1, 0.32, 1) to scale(0.97)",
+        "purpose": "Immediate physical depression feedback on all interactive .ares-btn triggers."
+      },
+      {
+        "name": "hover-lift",
+        "value": "transform 220ms cubic-bezier(0.23, 1, 0.32, 1) to translateY(-2px)",
+        "purpose": "Subtle hover elevation on roster cards gated strictly to fine-pointer devices."
+      },
+      {
+        "name": "topbar-underline",
+        "value": "transform 200ms cubic-bezier(0.23, 1, 0.32, 1) scaleX(0 -> 1)",
+        "purpose": "Active section indicator reveal beneath Topbar navigation buttons."
+      },
+      {
+        "name": "hero-scroll-split",
+        "value": "useScroll [0, 0.55] -> FTC ARES: 0vw to -82vw, 23438: 0vw to +82vw; rings scale 1 -> 1.06",
+        "purpose": "Scroll-driven horizontal title separation clearing the viewport edges on scroll down."
+      },
+      {
+        "name": "track-isolation-fade",
+        "value": "opacity 180ms–200ms ease (cards 0.45, pins 0.30, arrows 0.18)",
+        "purpose": "Attenuates sibling robot subsystems when a single hardware path is isolated."
+      },
+      {
+        "name": "reduced-motion-override",
+        "value": "prefers-reduced-motion: reduce -> scroll-behavior: auto; hero split locked to 0vw and opacity 1",
+        "purpose": "Eliminates scroll-linked translation and smooth-scroll motion for motion-sensitive users."
+      }
+    ],
+    "breakpoints": [
+      { "name": "sm", "value": "640px" },
+      { "name": "md", "value": "768px" },
+      { "name": "lg", "value": "1024px" },
+      { "name": "xl", "value": "1280px" },
+      { "name": "container-max", "value": "1360px" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Crimson CTA",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "High-emphasis zero-radius action trigger framed in Attic Gold for sponsor outreach.",
+      "html": "<button type=\"button\" class=\"ds-btn-primary\"><svg class=\"ds-btn-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"12\" r=\"10\"/><line x1=\"22\" y1=\"12\" x2=\"18\" y2=\"12\"/><line x1=\"6\" y1=\"12\" x2=\"2\" y2=\"12\"/><line x1=\"12\" y1=\"6\" x2=\"12\" y2=\"2\"/><line x1=\"12\" y1=\"22\" x2=\"12\" y2=\"18\"/></svg><span>Reach Out to Sponsor</span></button>",
+      "css": ".ds-btn-primary { display: inline-flex; align-items: center; gap: 10px; border: 1px solid var(--ares-gold, #F5C518); border-radius: 0; background-color: var(--ares-red, #E03422); color: #FFFDF8; padding: 14px 28px; font-family: var(--font-sans, \"Archivo\", system-ui, sans-serif); font-size: 14px; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; cursor: pointer; box-shadow: var(--shadow-plate, 0 18px 40px -16px rgba(0,0,0,0.72), 0 4px 12px -4px rgba(0,0,0,0.45)); transition: transform 150ms cubic-bezier(0.23, 1, 0.32, 1), background-color 180ms ease, border-color 180ms ease; } .ds-btn-icon { width: 16px; height: 16px; color: #F5C518; flex-shrink: 0; } .ds-btn-primary:hover { background-color: #C62818; } .ds-btn-primary:active { transform: scale(0.97); } .ds-btn-primary:focus-visible { outline: 2px solid var(--ares-gold, #F5C518); outline-offset: 3px; }"
+    },
+    {
+      "name": "Secondary Telemetry CTA",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Translucent orange-wash secondary action button for jumping to the robot schematic.",
+      "html": "<button type=\"button\" class=\"ds-btn-secondary\"><span>Inspect Our Robot</span><svg class=\"ds-btn-sec-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 5v14\"/><path d=\"m19 12-7 7-7-7\"/></svg></button>",
+      "css": ".ds-btn-secondary { display: inline-flex; align-items: center; gap: 8px; border: 1px solid var(--border-gold, rgba(245, 197, 24, 0.34)); border-radius: 0; background-color: var(--ares-orange-soft, rgba(242, 106, 27, 0.16)); color: var(--accent-gold-text, #F7CE3E); padding: 14px 24px; font-family: var(--font-sans, \"Archivo\", system-ui, sans-serif); font-size: 14px; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; cursor: pointer; transition: transform 150ms cubic-bezier(0.23, 1, 0.32, 1), background-color 180ms ease, border-color 180ms ease; } .ds-btn-sec-icon { width: 16px; height: 16px; flex-shrink: 0; } .ds-btn-secondary:hover { background-color: var(--ares-gold-soft, rgba(245, 197, 24, 0.14)); border-color: var(--ares-gold, #F5C518); } .ds-btn-secondary:active { transform: scale(0.97); } .ds-btn-secondary:focus-visible { outline: 2px solid var(--ares-gold, #F5C518); outline-offset: 3px; }"
+    },
+    {
+      "name": "Persistent Topbar",
+      "kind": "nav",
+      "refersTo": "topbar",
+      "description": "68px obsidian navigation bar locked dark across themes with crest left, crimson active underline center, and theme toggle plus cream CTA right.",
+      "html": "<header class=\"ds-topbar\"><div class=\"ds-topbar-inner\"><button type=\"button\" class=\"ds-topbar-brand\"><svg class=\"ds-topbar-crest\" viewBox=\"0 0 32 40\" fill=\"none\" aria-hidden=\"true\"><path d=\"M16 3L28 9V21C28 29 22 35 16 38C10 35 4 29 4 21V9L16 3Z\" fill=\"#E03422\" stroke=\"#F5C518\" stroke-width=\"2\"/><path d=\"M11 16L16 11L21 16V26H11V16Z\" fill=\"#F5C518\"/></svg><span class=\"ds-topbar-wordmark\">Ares</span></button><nav class=\"ds-topbar-nav\" aria-label=\"Primary sections\"><button type=\"button\" class=\"ds-nav-link ds-nav-link-active\" aria-current=\"location\">Hero</button><button type=\"button\" class=\"ds-nav-link\">Who We Are</button><button type=\"button\" class=\"ds-nav-link\">Meet the Team</button><button type=\"button\" class=\"ds-nav-link\">Our Robot</button></nav><div class=\"ds-topbar-actions\"><button type=\"button\" class=\"ds-theme-toggle\" aria-label=\"Switch theme\"><svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.85\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"12\" r=\"4\"/><path d=\"M12 2v2\"/><path d=\"M12 20v2\"/><path d=\"m4.93 4.93 1.41 1.41\"/><path d=\"m17.66 17.66 1.41 1.41\"/><path d=\"M2 12h2\"/><path d=\"M20 12h2\"/><path d=\"m6.34 17.66-1.41 1.41\"/><path d=\"m19.07 4.93-1.41 1.41\"/></svg></button><button type=\"button\" class=\"ds-topbar-cta\"><span>Sponsor us!</span><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.25\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M7 7h10v10\"/><path d=\"M7 17 17 7\"/></svg></button></div></div></header>",
+      "css": ".ds-topbar { height: 68px; width: 100%; background-color: var(--topbar-bg, rgba(11, 9, 8, 0.94)); border-bottom: 1px solid var(--topbar-border, rgba(247, 239, 226, 0.12)); backdrop-filter: blur(12px); } .ds-topbar-inner { max-width: 1360px; height: 100%; margin: 0 auto; padding: 0 24px; display: flex; align-items: center; justify-content: space-between; gap: 16px; } .ds-topbar-brand { display: inline-flex; align-items: center; gap: 12px; background: transparent; border: none; padding: 4px 0; cursor: pointer; } .ds-topbar-crest { height: 36px; width: auto; } .ds-topbar-wordmark { font-family: var(--font-display, \"Cinzel\", Georgia, serif); font-size: 22px; font-weight: 700; letter-spacing: 0.12em; color: #F7EFE2; } .ds-topbar-nav { display: flex; align-items: center; gap: 6px; } .ds-nav-link { position: relative; background: transparent; border: none; padding: 8px 14px; font-family: var(--font-sans, \"Archivo\", system-ui, sans-serif); font-size: 14px; font-weight: 600; letter-spacing: 0.02em; color: #B5A696; cursor: pointer; transition: color 180ms ease, transform 150ms cubic-bezier(0.23, 1, 0.32, 1); } .ds-nav-link:hover, .ds-nav-link-active { color: #F7EFE2; } .ds-nav-link::after { content: \"\"; position: absolute; left: 14px; right: 14px; bottom: 0; height: 2.5px; background-color: #E03422; transform: scaleX(0); transition: transform 200ms cubic-bezier(0.23, 1, 0.32, 1); } .ds-nav-link-active::after { transform: scaleX(1); } .ds-topbar-actions { display: flex; align-items: center; gap: 12px; } .ds-theme-toggle { display: flex; align-items: center; justify-content: center; width: 40px; height: 40px; border: 1px solid rgba(255, 255, 255, 0.15); background-color: rgba(255, 255, 255, 0.03); color: #F5C518; cursor: pointer; transition: transform 150ms cubic-bezier(0.23, 1, 0.32, 1), border-color 180ms ease, background-color 180ms ease; } .ds-theme-toggle:hover { border-color: rgba(245, 197, 24, 0.6); background-color: rgba(255, 255, 255, 0.07); } .ds-topbar-cta { display: inline-flex; align-items: center; gap: 6px; border: none; background-color: #F7EFE2; color: #0B0908; padding: 10px 16px; font-family: var(--font-sans, \"Archivo\", system-ui, sans-serif); font-size: 14px; font-weight: 700; cursor: pointer; transition: transform 150ms cubic-bezier(0.23, 1, 0.32, 1), background-color 180ms ease; } .ds-topbar-cta:hover { background-color: #FFFDF8; } .ds-topbar-brand:active, .ds-nav-link:active, .ds-theme-toggle:active, .ds-topbar-cta:active { transform: scale(0.97); } .ds-topbar-brand:focus-visible, .ds-nav-link:focus-visible, .ds-theme-toggle:focus-visible, .ds-topbar-cta:focus-visible { outline: 2px solid #F5C518; outline-offset: 3px; }"
+    },
+    {
+      "name": "Discipline & Track Filter Chips",
+      "kind": "chip",
+      "refersTo": "chip-filter",
+      "description": "Zero-radius uppercase toggle chips with tabular-num counters for roster and robot subsystem filtering.",
+      "html": "<div class=\"ds-chip-row\" role=\"group\" aria-label=\"Filter by role\"><button type=\"button\" class=\"ds-chip ds-chip-active\" aria-pressed=\"true\"><span>All</span><span class=\"ds-chip-count-active\">15</span></button><button type=\"button\" class=\"ds-chip\" aria-pressed=\"false\"><span>Engineers</span><span class=\"ds-chip-count\">9</span></button><button type=\"button\" class=\"ds-chip\" aria-pressed=\"false\"><span class=\"ds-chip-swatch\" aria-hidden=\"true\"></span><span>Shooter</span></button></div>",
+      "css": ".ds-chip-row { display: inline-flex; flex-wrap: wrap; gap: 8px; } .ds-chip { display: inline-flex; align-items: center; gap: 6px; border: 1px solid var(--border-subtle, rgba(247, 239, 226, 0.12)); border-radius: 0; background-color: var(--bg-void, #0B0908); color: var(--ink-secondary, #C8B9A8); padding: 8px 12px; font-family: var(--font-sans, \"Archivo\", system-ui, sans-serif); font-size: 12px; font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase; font-variant-numeric: tabular-nums; cursor: pointer; transition: transform 150ms cubic-bezier(0.23, 1, 0.32, 1), border-color 180ms ease, color 180ms ease; } .ds-chip:hover { border-color: var(--ares-orange, #F26A1B); color: var(--ink-primary, #F7EFE2); } .ds-chip-active { border-color: var(--ares-gold, #F5C518); background-color: var(--ares-gold, #F5C518); color: var(--ink-on-gold, #0B0908); } .ds-chip-active:hover { border-color: var(--ares-gold, #F5C518); color: var(--ink-on-gold, #0B0908); } .ds-chip-count { font-size: 11px; color: var(--ink-muted, #A49483); } .ds-chip-count-active { font-size: 11px; color: var(--ink-on-gold-muted, rgba(11, 9, 8, 0.78)); } .ds-chip-swatch { width: 8px; height: 8px; background-color: var(--ares-red, #E03422); flex-shrink: 0; } .ds-chip:active { transform: scale(0.97); } .ds-chip:focus-visible { outline: 2px solid var(--ares-gold, #F5C518); outline-offset: 3px; }"
+    },
+    {
+      "name": "Robot Telemetry Callout Card",
+      "kind": "card",
+      "refersTo": "card-telemetry",
+      "description": "Track-isolating subsystem card that elevates on focus with gold perimeter while attenuating non-selected siblings to 45% opacity.",
+      "html": "<div class=\"ds-callout-stack\"><button type=\"button\" class=\"ds-callout ds-callout-active\" aria-pressed=\"true\"><div class=\"ds-callout-head\"><h3 class=\"ds-callout-title\">Dual-Wheel Flywheel Shooter</h3><span class=\"ds-callout-swatch-red\" aria-hidden=\"true\"></span></div><p class=\"ds-callout-tag-red\">STAGE 3 · LAUNCH</p><p class=\"ds-callout-body\">Twin treaded flywheels powered by a direct-drive motor launch indexed game pieces.</p></button><button type=\"button\" class=\"ds-callout ds-callout-dimmed\" aria-pressed=\"false\"><div class=\"ds-callout-head\"><h3 class=\"ds-callout-title\">Elastic Band Transfer</h3><span class=\"ds-callout-swatch-gold\" aria-hidden=\"true\"></span></div><p class=\"ds-callout-tag-gold\">STAGE 2 · INDEX</p><p class=\"ds-callout-body\">Criss-crossed orange surgical bands grip and guide pieces cleanly to the shooter.</p></button></div>",
+      "css": ".ds-callout-stack { display: flex; flex-direction: column; gap: 16px; max-width: 310px; } .ds-callout { width: 100%; text-align: left; border: 1px solid var(--border-subtle, rgba(247, 239, 226, 0.12)); border-radius: 0; background-color: var(--bg-surface, #14100E); padding: 16px; cursor: pointer; transition: transform 150ms cubic-bezier(0.23, 1, 0.32, 1), opacity 200ms ease, border-color 180ms ease, background-color 180ms ease; } .ds-callout:hover { border-color: var(--border-strong, rgba(247, 239, 226, 0.24)); opacity: 1; } .ds-callout-active { border-color: var(--ares-gold, #F5C518); background-color: var(--bg-elevated, #1D1714); box-shadow: var(--shadow-plate, 0 18px 40px -16px rgba(0,0,0,0.72), 0 4px 12px -4px rgba(0,0,0,0.45)); } .ds-callout-dimmed { opacity: 0.45; } .ds-callout-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 8px; } .ds-callout-title { margin: 0; font-family: var(--font-display, \"Cinzel\", Georgia, serif); font-size: 16px; font-weight: 700; line-height: 1.35; color: var(--ink-primary, #F7EFE2); } .ds-callout-swatch-red { width: 8px; height: 8px; margin-top: 6px; background-color: var(--ares-red, #E03422); flex-shrink: 0; } .ds-callout-swatch-gold { width: 8px; height: 8px; margin-top: 6px; background-color: var(--ares-gold, #F5C518); flex-shrink: 0; } .ds-callout-tag-red { margin: 4px 0 0; font-family: var(--font-sans, \"Archivo\", system-ui, sans-serif); font-size: 11px; font-weight: 700; letter-spacing: 0.09em; text-transform: uppercase; font-variant-numeric: tabular-nums; color: var(--accent-red-text, #FF6B57); } .ds-callout-tag-gold { margin: 4px 0 0; font-family: var(--font-sans, \"Archivo\", system-ui, sans-serif); font-size: 11px; font-weight: 700; letter-spacing: 0.09em; text-transform: uppercase; font-variant-numeric: tabular-nums; color: var(--accent-gold-text, #F7CE3E); } .ds-callout-body { margin: 8px 0 0; font-family: var(--font-sans, \"Archivo\", system-ui, sans-serif); font-size: 13.5px; line-height: 1.55; color: var(--ink-secondary, #C8B9A8); } .ds-callout:active { transform: scale(0.97); } .ds-callout:focus-visible { outline: 2px solid var(--ares-gold, #F5C518); outline-offset: 3px; opacity: 1; }"
+    },
+    {
+      "name": "Roster Portrait Card",
+      "kind": "card",
+      "refersTo": "card-roster",
+      "description": "Carbon-matted student portrait dossier featuring a 2px discipline top accent rule and gentle hover lift.",
+      "html": "<article class=\"ds-roster-card\" tabindex=\"0\"><div class=\"ds-roster-mat\"><svg class=\"ds-roster-figure\" viewBox=\"0 0 180 240\" fill=\"none\" aria-hidden=\"true\"><rect width=\"180\" height=\"240\" fill=\"#0F0C0A\"/><circle cx=\"90\" cy=\"84\" r=\"34\" fill=\"#2A221D\" stroke=\"#C8B9A8\" stroke-opacity=\"0.35\" stroke-width=\"1.5\"/><path d=\"M32 240C36 184 58 152 90 152C122 152 144 184 148 240H32Z\" fill=\"#2A221D\" stroke=\"#C8B9A8\" stroke-opacity=\"0.35\" stroke-width=\"1.5\"/></svg><span class=\"ds-roster-vignette\" aria-hidden=\"true\"></span></div><div class=\"ds-roster-meta\"><div><h3 class=\"ds-roster-name\">Enming Zhao</h3><p class=\"ds-roster-role\">Captain</p></div><span class=\"ds-roster-notch\" aria-hidden=\"true\"><span class=\"ds-roster-bar-top\"></span><span class=\"ds-roster-bar-bot\"></span></span></div></article>",
+      "css": ".ds-roster-card { width: 220px; display: flex; flex-direction: column; border: 1px solid var(--border-subtle, rgba(247, 239, 226, 0.12)); border-top: 2px solid var(--ares-gold, #F5C518); border-radius: 0; background-color: var(--bg-void, #0B0908); padding: 8px; box-shadow: var(--shadow-plate, 0 18px 40px -16px rgba(0,0,0,0.72), 0 4px 12px -4px rgba(0,0,0,0.45)); transition: transform 220ms cubic-bezier(0.23, 1, 0.32, 1), border-color 200ms ease; } .ds-roster-card:hover { transform: translateY(-2px); border-color: var(--border-strong, rgba(247, 239, 226, 0.24)); border-top-color: var(--ares-gold, #F5C518); } .ds-roster-card:active { transform: translateY(0); } .ds-roster-card:focus-visible { outline: 2px solid var(--ares-gold, #F5C518); outline-offset: 3px; } .ds-roster-mat { position: relative; aspect-ratio: 3 / 4; overflow: hidden; border: 1px solid var(--border-subtle, rgba(247, 239, 226, 0.12)); background-color: var(--bg-inset, #0F0C0A); } .ds-roster-figure { width: 100%; height: 100%; display: block; transition: transform 300ms cubic-bezier(0.23, 1, 0.32, 1); } .ds-roster-card:hover .ds-roster-figure { transform: scale(1.03); } .ds-roster-vignette { position: absolute; inset: 0; pointer-events: none; box-shadow: inset 0 0 0 1px rgba(11, 9, 8, 0.22), inset 0 -18px 24px -16px rgba(11, 9, 8, 0.55); } .ds-roster-meta { display: flex; align-items: flex-start; justify-content: space-between; gap: 8px; padding: 12px 6px 6px; } .ds-roster-name { margin: 0; font-family: var(--font-display, \"Cinzel\", Georgia, serif); font-size: 16px; font-weight: 700; line-height: 1.375; letter-spacing: 0.02em; color: var(--ink-primary, #F7EFE2); } .ds-roster-role { margin: 4px 0 0; font-family: var(--font-sans, \"Archivo\", system-ui, sans-serif); font-size: 12px; font-weight: 600; letter-spacing: 0.05em; text-transform: uppercase; color: var(--accent-gold-text, #F7CE3E); } .ds-roster-notch { display: flex; flex-direction: column; gap: 2px; margin-top: 4px; flex-shrink: 0; } .ds-roster-bar-top { width: 4px; height: 10px; background-color: var(--ares-gold, #F5C518); } .ds-roster-bar-bot { width: 4px; height: 6px; background-color: var(--border-strong, rgba(247, 239, 226, 0.24)); }"
+    },
+    {
+      "name": "Custom Offer Input Field",
+      "kind": "input",
+      "refersTo": "input-field",
+      "description": "Zero-radius carbon text field paired with uppercase Archivo label for bespoke sponsorship inquiries.",
+      "html": "<div class=\"ds-field\"><label class=\"ds-field-label\" for=\"ds-sponsor-org\">Company or Organization</label><input id=\"ds-sponsor-org\" class=\"ds-input\" type=\"text\" placeholder=\"e.g., Horizon Precision Machining\" /></div>",
+      "css": ".ds-field { display: flex; flex-direction: column; gap: 6px; max-width: 420px; } .ds-field-label { font-family: var(--font-sans, \"Archivo\", system-ui, sans-serif); font-size: 12px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-secondary, #C8B9A8); } .ds-input { width: 100%; box-sizing: border-box; border: 1px solid var(--border-subtle, rgba(247, 239, 226, 0.12)); border-radius: 0; background-color: var(--bg-surface, #14100E); color: var(--ink-primary, #F7EFE2); caret-color: var(--ares-orange, #F26A1B); padding: 10px 14px; font-family: var(--font-sans, \"Archivo\", system-ui, sans-serif); font-size: 14px; line-height: 1.5; transition: border-color 180ms ease; } .ds-input::placeholder { color: var(--ink-muted, #A49483); } .ds-input:hover { border-color: var(--border-strong, rgba(247, 239, 226, 0.24)); } .ds-input:focus, .ds-input:focus-visible { border-color: var(--ares-gold, #F5C518); outline: 2px solid var(--ares-gold, #F5C518); outline-offset: 2px; } .ds-input:active { border-color: var(--ares-gold, #F5C518); }"
+    },
+    {
+      "name": "Reticle Hardware Target Pin",
+      "kind": "custom",
+      "refersTo": "target-pin",
+      "description": "Reserved circular optical reticle pin anchored onto robot hardware coordinates with scale-up focus state.",
+      "html": "<div class=\"ds-pin-row\"><button type=\"button\" class=\"ds-pin ds-pin-orange\" aria-label=\"Inspect Active Ground Intake\"><span class=\"ds-pin-ring\"><span class=\"ds-pin-dot\"></span></span></button><button type=\"button\" class=\"ds-pin ds-pin-gold\" aria-label=\"Inspect Elastic Band Transfer\"><span class=\"ds-pin-ring\"><span class=\"ds-pin-dot\"></span></span></button><button type=\"button\" class=\"ds-pin ds-pin-red\" aria-label=\"Inspect Dual-Wheel Flywheel Shooter\"><span class=\"ds-pin-ring\"><span class=\"ds-pin-dot\"></span></span></button></div>",
+      "css": ".ds-pin-row { display: inline-flex; align-items: center; gap: 16px; padding: 10px; background-color: var(--bg-inset, #0F0C0A); } .ds-pin { display: inline-flex; align-items: center; justify-content: center; width: 28px; height: 28px; padding: 0; border: none; border-radius: 9999px; background: transparent; cursor: pointer; } .ds-pin-ring { display: flex; align-items: center; justify-content: center; width: 20px; height: 20px; border-radius: 9999px; border: 2px solid currentColor; background-color: rgba(11, 9, 8, 0.85); transition: transform 150ms cubic-bezier(0.23, 1, 0.32, 1); } .ds-pin-dot { width: 8px; height: 8px; border-radius: 9999px; background-color: currentColor; } .ds-pin-orange { color: var(--ares-orange, #F26A1B); } .ds-pin-gold { color: var(--ares-gold, #F5C518); } .ds-pin-red { color: var(--ares-red, #E03422); } .ds-pin:hover .ds-pin-ring { transform: scale(1.25); } .ds-pin:active .ds-pin-ring { transform: scale(1.1); } .ds-pin:focus-visible { outline: 2px solid var(--ares-gold, #F5C518); outline-offset: 3px; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Hellenic Telemetry Arena",
+    "overview": "FTC ARES 23438 presents a 15-student *FIRST*® Tech Challenge robotics team inside a calibrated engineering arena where ancient Greek monumentality meets precision hardware instrumentation. Warm obsidian vacuum surfaces (`#0B0908`) and carbon telemetry plates (`#14100E`) let real team photographs, studio portraits, and the actual competition robot carry the visual weight, framed by razor-thin corner reticles and concentric red, orange, and gold detector rings.\n\nEvery visual decision serves two live audiences without splitting the experience: prospective sponsors assessing engineering seriousness before starting a bespoke partnership conversation, and FTC alliance scouts inspecting how the robot intakes, transfers, and launches game elements. An optional Daylight Parchment polarity (`#FAF4E8`) keeps the same architectural contrast and *FIRST*® logo compliance in bright pit lighting while holding the persistent navigation bar anchored in dark obsidian.\n\nThe system explicitly rejects generic school-club templates, SaaS gradient pills, glowing neon borders, stock robotics imagery, fabricated accolades, and tiered bronze/silver/gold sponsorship pricing tables.",
+    "keyCharacteristics": [
+      "**Obsidian Forge Triad:** Warm obsidian and carbon grounds energized solely by ARES Crimson, Signal Orange, and Attic Gold hardware tracks and reticle ticks.",
+      "**Chiseled Greek & Technical Pair:** Self-hosted `Cinzel` display capitals anchored by crisp `Archivo` prose and tabular numerals for counts, stages, and team numbers.",
+      "**Sharp Instrument Geometry:** Zero-radius architectural plates (`0px`) with L-bracket corner reticles, reserving circular geometry (`9999px`) strictly for orbital crests and hardware target pins.",
+      "**Track-Isolation Inspection:** Hovering, focusing, or clicking any robot subsystem isolates its leader arrow, hardware pin, and readout strip while dimming sibling tracks.",
+      "**Bespoke Sponsorship Architecture:** Ruled impact storytelling beside an open custom-offer composer with zero package grids or fixed tier tables."
+    ],
+    "rules": [
+      {
+        "name": "The Obsidian Forge Triad Rule",
+        "body": "Anchor every layout in warm obsidian (`#0B0908`) and carbon (`#14100E`) grounds (or warm parchment `#FAF4E8` and linen `#F2E9D9` in daylight mode) and deploy ARES Crimson (`#E03422`), Signal Orange (`#F26A1B`), and Attic Gold (`#F5C518`) strictly as purposeful hardware tracks, focal reticles, and primary action triggers. Small text never reuses raw saturated fills on dark panels; it routes exclusively through the dedicated AA-safe text registers (`#FF6B57`, `#FF8C42`, `#F7CE3E` on dark; `#991B1B`, `#B43D0A`, `#8A3B06` on light) so legibility stays above 4.5:1.",
+        "section": "colors"
+      },
+      {
+        "name": "The Polarity-Safe Emblem Rule",
+        "body": "Official *FIRST*® Tech Challenge logos must always switch polarity with the active surface: full-color reverse (`ftc-logo-reverse.png`) on Obsidian Arena grounds and full-color standard (`ftc-logo-light.png`) on Daylight Parchment grounds. Render the horizontal emblem at a minimum `60px` digital height (`60px`–`64px`) inside unobstructed clear space (`16px` horizontal, `8px` vertical minimum padding) with no surrounding border, card, badge, tint, rotation, or crop, and format *FIRST*® in italic ALL CAPS with `®` on first reference.",
+        "section": "colors"
+      },
+      {
+        "name": "The Chiseled Display & Tabular Instrument Rule",
+        "body": "Reserve `Cinzel` strictly for architectural landmarks—team wordmarks, display titles, section headings, and card/callout titles—with `text-wrap: balance` preventing ragged line breaks. Keep all prose, controls, form inputs, and telemetry tags in `Archivo`, and enable `font-variant-numeric: tabular-nums` on team numbers (`23438`), filter counts, numbered mobile target pins, and stage metadata so alignment never shifts during scrolling or filtering.",
+        "section": "typography"
+      },
+      {
+        "name": "The Zero-Packages Partnership Rule",
+        "body": "Present sponsorship exclusively as an open, two-column editorial conversation: ruled narrative impact areas on the left explaining how funding and donated resources accelerate engineering, paired with a direct custom-offer email bar and composer on the right. Never introduce sponsorship tier grids, bronze/silver/gold packages, pricing matrices, or transactional benefit tables anywhere in the system.",
+        "section": "layout"
+      },
+      {
+        "name": "The Track-Isolation Depth Rule",
+        "body": "Communicate interactive focus in robotics schematics through selective attenuation rather than popups or heavy modals: selecting, hovering, or focusing a subsystem promotes its callout card to `--bg-elevated` with a gold border and `--shadow-plate`, thickens its leader arrow (`2.75px` over a `6.5px` obsidian halo), scales its hardware target pin to `1.25×`, and updates the synchronized readout strip while dimming non-selected cards (`45%` opacity), inactive pins (`30%`), and inactive arrows (`18%`).",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do anchor obsidian surfaces in `#0B0908`, `#14100E`, and `#1D1714` (or daylight parchment `#FAF4E8` and `#F2E9D9`) and restrict brand color to the ARES crimson (`#E03422`), orange (`#F26A1B`), and gold (`#F5C518`) triad.",
+      "Do use the AA-safe text registers (`#FF6B57`, `#FF8C42`, `#F7CE3E` on dark; `#991B1B`, `#B43D0A`, `#8A3B06` on light) for all small colored labels, tags, and inline accents, pairing `#9A4307` active chips with `#FFFDF8` ink in Daylight Parchment mode.",
+      "Do pair `Cinzel` headings with `Archivo` prose and enable `tabular-nums` on `23438`, filter counts, numbered robot pins, and telemetry tags.",
+      "Do render the official *FIRST*® Tech Challenge horizontal logo unboxed at `>=60px` digital height with generous clear space, switching automatically between `ftc-logo-reverse.png` (dark) and `ftc-logo-light.png` (light), and style *FIRST*® in italic ALL CAPS with `®` on first reference.",
+      "Do keep the persistent `68px` Topbar locked to dark obsidian (`rgba(11, 9, 8, 0.94)` / `rgba(14, 11, 10, 0.96)`) across both themes so it stays true to `Topbar.png`.",
+      "Do pair every robot diagram leader arrow with an obsidian backing halo (`#0B0908` at `82%` opacity) and preserve full keyboard focus and track-isolation dimming (`45%` cards, `30%` pins, `18%` arrows).",
+      "Do honor `prefers-reduced-motion` by disabling smooth-scroll overrides and locking the hero scroll-split transforms to `0vw`."
+    ],
+    "donts": [
+      "Don't add sponsorship tiers, bronze/silver/gold packages, pricing tables, or preset sponsor benefit checklists—companies must always initiate their own custom offer.",
+      "Don't place a border, pill, drop shadow, background box, crop, or recolor around the official *FIRST*® Tech Challenge logo, or shrink it below `60px` height.",
+      "Don't apply border-radius to buttons, cards, inputs, filter chips, or toasts; reserve full-circle (`9999px`) geometry strictly for the hero crest reticle and robot hardware target pins.",
+      "Don't fabricate sponsor logos, match win-loss records, awards, testimonials, or swap real team and robot photography for generic stock imagery.",
+      "Don't place decorative kickers/eyebrows above section headings, introduce neon glows or hard offset shadows, or set UI copy below readable label sizing (`11px`–`12px` floor).",
+      "Don't use raw `#E03422` crimson or muted browns for small body links on dark obsidian backgrounds where contrast falls below WCAG AA (`4.5:1`)."
+    ]
+  }
+}
