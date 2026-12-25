@@ -498,7 +498,6 @@
 /* Crisp ARES emblem separation on obsidian */
 .ares-crest-img {
   filter: drop-shadow(0 2px 10px rgba(0, 0, 0, 0.72));
-  transition: transform 200ms var(--ease-out);
 }
 
 /* Responsive tactile button mechanics (clean step & press, zero tacky shine sweep) */
@@ -532,10 +531,6 @@
 
   .ares-btn-step:active {
     transform: translate3d(0, 1px, 0) scale(0.975);
-  }
-
-  .group:hover .ares-crest-img {
-    transform: scale(1.04);
   }
 
   .group:hover .ares-img-zoom {
