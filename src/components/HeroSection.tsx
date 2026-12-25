@@ -1,4 +1,5 @@
 import { type PointerEvent } from 'react'
+import { ArrowDown, ArrowUpRight } from 'lucide-react'
 import { motion, useMotionValue, useReducedMotion, useSpring } from 'motion/react'
 
 interface HeroSectionProps {
@@ -13,42 +14,6 @@ const CREST_SPRING = {
   stiffness: 155,
   damping: 28,
   mass: 0.6,
-}
-
-/** Fetched via better-icons MCP: ph:handshake-duotone */
-function HandshakeDuotoneIcon({ className }: { className?: string }) {
-  return (
-    <svg
-      aria-hidden="true"
-      viewBox="0 0 256 256"
-      className={className}
-      fill="currentColor"
-    >
-      <path
-        d="m200 152l-40 40l-64-16l-56-40l32.68-65.37L128 56l55.32 14.63l.28 1.37H144l-45.66 44.29a8 8 0 0 0 1.38 12.42C117.23 139.9 141 139.13 160 120Z"
-        opacity=".24"
-      />
-      <path d="m254.3 107.91l-25.52-51.06a16 16 0 0 0-21.47-7.15l-24.87 12.43l-52.39-13.86a8.14 8.14 0 0 0-4.1 0L73.56 62.13L48.69 49.7a16 16 0 0 0-21.47 7.15L1.7 107.9a16 16 0 0 0 7.15 21.47l27 13.51l55.49 39.63a8.1 8.1 0 0 0 2.71 1.25l64 16a8 8 0 0 0 7.6-2.1l55.07-55.08l26.42-13.21a16 16 0 0 0 7.15-21.46Zm-54.89 33.37L165 113.72a8 8 0 0 0-10.68.61C136.51 132.27 116.66 130 104 122l43.24-42h31.81l27.21 54.41ZM41.53 64L62 74.22l-25.57 51.05L16 115.06Zm116 119.13l-58.11-14.52l-49.2-35.14l28-56L128 64.28l9.8 2.59l-45 43.68l-.08.09a16 16 0 0 0 2.72 24.81c20.56 13.13 45.37 11 64.91-5L188 152.66Zm62-57.87l-25.52-51L214.47 64L240 115.06Zm-87.75 92.67a8 8 0 0 1-7.75 6.06a8 8 0 0 1-1.95-.24l-41.67-10.42a7.9 7.9 0 0 1-2.71-1.25l-26.35-18.82a8 8 0 0 1 9.3-13l25.11 17.94L126 208.24a8 8 0 0 1 5.82 9.7Z" />
-    </svg>
-  )
-}
-
-/** Fetched via better-icons MCP: ph:cpu-duotone */
-function CpuDuotoneIcon({ className }: { className?: string }) {
-  return (
-    <svg
-      aria-hidden="true"
-      viewBox="0 0 256 256"
-      className={className}
-      fill="currentColor"
-    >
-      <path
-        d="M200 48H56a8 8 0 0 0-8 8v144a8 8 0 0 0 8 8h144a8 8 0 0 0 8-8V56a8 8 0 0 0-8-8m-48 104h-48v-48h48Z"
-        opacity=".24"
-      />
-      <path d="M152 96h-48a8 8 0 0 0-8 8v48a8 8 0 0 0 8 8h48a8 8 0 0 0 8-8v-48a8 8 0 0 0-8-8m-8 48h-32v-32h32Zm88 0h-16v-32h16a8 8 0 0 0 0-16h-16V56a16 16 0 0 0-16-16h-40V24a8 8 0 0 0-16 0v16h-32V24a8 8 0 0 0-16 0v16H56a16 16 0 0 0-16 16v40H24a8 8 0 0 0 0 16h16v32H24a8 8 0 0 0 0 16h16v40a16 16 0 0 0 16 16h40v16a8 8 0 0 0 16 0v-16h32v16a8 8 0 0 0 16 0v-16h40a16 16 0 0 0 16-16v-40h16a8 8 0 0 0 0-16m-32 56H56V56h144z" />
-    </svg>
-  )
 }
 
 /** Fetched via better-icons MCP: ph:pause-duotone */
@@ -212,25 +177,33 @@ export function HeroSection({
           custom community partnerships.
         </p>
 
-        {/* Crisp cyber-chamfered CTAs with Phosphor duotone icons & clean step-and-press feedback */}
-        <div className="hero-enter-actions mt-7 flex flex-wrap items-center justify-center gap-3.5 sm:mt-9 sm:gap-4">
+        {/* Refined, unslopped Intro CTAs — warm alabaster primary + frosted obsidian secondary */}
+        <div className="hero-enter-actions mt-8 flex flex-col items-stretch justify-center gap-3 sm:mt-9 sm:flex-row sm:items-center sm:gap-3.5">
           <button
             id="hero-sponsor-cta"
             type="button"
             onClick={() => onNavigate('sponsorships')}
-            className="ares-btn ares-btn-step cyber-chamfer-sm group inline-flex min-h-[48px] items-center gap-2.5 border border-[var(--ares-gold)]/90 bg-[var(--ares-red)] px-6 py-3.5 text-sm font-bold tracking-[0.06em] uppercase text-[#FFFDF8] shadow-[var(--shadow-plate)] hover:bg-[#DC2616] sm:px-7"
+            className="hero-cta-primary inline-flex min-h-[48px] cursor-pointer items-center justify-center gap-2 rounded-full bg-[#FAF3E8] px-7 py-3 text-[15px] font-semibold tracking-[-0.005em] text-[#090707]"
           >
-            <HandshakeDuotoneIcon className="ares-icon-nudge h-[18px] w-[18px] shrink-0 text-[#FFD84D]" />
-            <span>Reach Out to Sponsor</span>
+            <span>Sponsor Us!</span>
+            <ArrowUpRight
+              aria-hidden="true"
+              className="hero-cta-arrow-tr size-4 shrink-0"
+              strokeWidth={2}
+            />
           </button>
 
           <button
             type="button"
             onClick={() => onNavigate('our-robot')}
-            className="ares-btn ares-btn-step cyber-chamfer-sm group inline-flex min-h-[48px] items-center gap-2.5 border border-[var(--border-strong)] bg-[#140E0C]/92 px-6 py-3.5 text-sm font-bold tracking-[0.06em] uppercase text-[var(--ink-primary)] hover:border-[var(--ares-gold)] hover:bg-[#1E1410] hover:text-[var(--accent-gold-text)] sm:px-7"
+            className="hero-cta-secondary inline-flex min-h-[48px] cursor-pointer items-center justify-center gap-2 rounded-full border border-white/[0.18] bg-[#161210] px-7 py-3 text-[15px] font-medium tracking-[-0.005em] text-[#FAF3E8]"
           >
-            <CpuDuotoneIcon className="ares-icon-nudge h-[18px] w-[18px] shrink-0 text-[var(--ares-orange)]" />
-            <span>Inspect Our Robot</span>
+            <span>View Our Current Robot</span>
+            <ArrowDown
+              aria-hidden="true"
+              className="hero-cta-arrow-down size-4 shrink-0 text-[#C7BCAE]"
+              strokeWidth={1.85}
+            />
           </button>
         </div>
       </div>

@@ -110,12 +110,13 @@ export function Topbar({ activeSection, onNavigate }: TopbarProps) {
           <button
             type="button"
             onClick={() => handleNavClick('sponsorships')}
-            className="ares-btn cyber-cta-sheen cyber-chamfer-sm group hidden min-h-[44px] items-center gap-1.5 whitespace-nowrap bg-[#FAF3E8] px-4 py-2.5 text-sm font-bold text-[#070606] hover:bg-[#FFD026] sm:inline-flex"
+            className="hero-cta-primary hidden min-h-[44px] cursor-pointer items-center justify-center gap-1.5 whitespace-nowrap rounded-full bg-[#FAF3E8] px-5 py-2.5 text-sm font-semibold tracking-[-0.005em] text-[#090707] sm:inline-flex"
           >
-            <span>Sponsor us!</span>
+            <span>Sponsor Us!</span>
             <ArrowUpRight
-              className="ares-icon-tr h-4 w-4 shrink-0"
-              strokeWidth={2.25}
+              aria-hidden="true"
+              className="hero-cta-arrow-tr size-4 shrink-0"
+              strokeWidth={2}
             />
           </button>
 
@@ -186,12 +187,13 @@ export function Topbar({ activeSection, onNavigate }: TopbarProps) {
           type="button"
           tabIndex={mobileOpen ? 0 : -1}
           onClick={() => handleNavClick('sponsorships')}
-          className="ares-btn cyber-chamfer-sm group mt-4 flex min-h-[44px] w-full items-center justify-center gap-2 bg-[#FAF3E8] px-4 py-3 text-sm font-bold text-[#070606]"
+          className="hero-cta-primary mt-4 flex min-h-[46px] w-full cursor-pointer items-center justify-center gap-2 rounded-full bg-[#FAF3E8] px-5 py-3 text-sm font-semibold tracking-[-0.005em] text-[#090707]"
         >
-          <span>Sponsor us!</span>
+          <span>Sponsor Us!</span>
           <ArrowUpRight
-            className="ares-icon-tr h-4 w-4 shrink-0"
-            strokeWidth={2.25}
+            aria-hidden="true"
+            className="hero-cta-arrow-tr size-4 shrink-0"
+            strokeWidth={2}
           />
         </button>
       </div>

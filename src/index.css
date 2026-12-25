@@ -231,24 +231,6 @@
   font-variant-numeric: tabular-nums;
 }
 
-/* Cyber HUD circuit grid + subtle CRT scanlines */
-.cyber-grid-bg {
-  background-image:
-    linear-gradient(
-      to bottom,
-      rgba(255, 107, 26, 0.03) 1px,
-      transparent 1px
-    ),
-    radial-gradient(rgba(255, 208, 38, 0.14) 1px, transparent 1px),
-    linear-gradient(to right, rgba(255, 51, 34, 0.05) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(255, 51, 34, 0.05) 1px, transparent 1px);
-  background-size:
-    100% 4px,
-    32px 32px,
-    96px 96px,
-    96px 96px;
-}
-
 /* Secondary cyber HUD matrix surface */
 .cyber-mesh-bg {
   background-image:
@@ -302,16 +284,7 @@
   vertical-align: bottom;
 }
 
-/* Compositor-only cyber telemetry & refined Intro entrance keyframes */
-@keyframes cyber-arrow-signal {
-  from {
-    stroke-dashoffset: 180;
-  }
-  to {
-    stroke-dashoffset: 0;
-  }
-}
-
+/* Compositor-only refined Intro entrance keyframes */
 @keyframes hero-stage-in {
   from {
     opacity: 0;
@@ -372,11 +345,6 @@
   to {
     opacity: 1;
   }
-}
-
-.cyber-arrow-pulse {
-  stroke-dasharray: 14 166;
-  animation: cyber-arrow-signal 3.4s linear infinite;
 }
 
 .hero-enter-stage {
@@ -574,10 +542,6 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .cyber-arrow-pulse {
-    animation: none;
-  }
-
   .hero-enter-stage,
   .hero-enter-crest,
   .hero-word-primary,
@@ -607,6 +571,78 @@
   .group:hover .ares-icon-tr,
   .group:hover .ares-icon-nudge,
   .group:hover .ares-brand-icon {
+    transform: none;
+  }
+}
+
+/* Hero Primary & Secondary Pill CTAs (clean, unslopped, fine-pointer gated) */
+.hero-cta-primary {
+  touch-action: manipulation;
+  box-shadow:
+    0 12px 28px -12px rgba(0, 0, 0, 0.72),
+    inset 0 1px 0 rgba(255, 255, 255, 0.9);
+  transition:
+    transform 130ms var(--ease-out),
+    background-color 150ms ease,
+    box-shadow 160ms var(--ease-out);
+}
+
+.hero-cta-secondary {
+  touch-action: manipulation;
+  box-shadow:
+    0 12px 28px -14px rgba(0, 0, 0, 0.7),
+    inset 0 1px 0 rgba(255, 255, 255, 0.08);
+  transition:
+    transform 130ms var(--ease-out),
+    background-color 150ms ease,
+    border-color 150ms ease,
+    color 150ms ease;
+}
+
+.hero-cta-primary:active,
+.hero-cta-secondary:active {
+  transform: scale(0.97);
+}
+
+.hero-cta-arrow-tr,
+.hero-cta-arrow-down {
+  transition:
+    transform 160ms var(--ease-out),
+    color 150ms ease;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .hero-cta-primary:hover {
+    transform: translate3d(0, -1px, 0);
+    background-color: #ffffff;
+    box-shadow:
+      0 16px 32px -12px rgba(0, 0, 0, 0.8),
+      inset 0 1px 0 rgba(255, 255, 255, 1);
+  }
+
+  .hero-cta-primary:hover .hero-cta-arrow-tr {
+    transform: translate3d(2px, -2px, 0);
+  }
+
+  .hero-cta-secondary:hover {
+    transform: translate3d(0, -1px, 0);
+    background-color: #211b18;
+    border-color: rgba(250, 243, 232, 0.34);
+  }
+
+  .hero-cta-secondary:hover .hero-cta-arrow-down {
+    transform: translate3d(0, 2px, 0);
+    color: #faf3e8;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-cta-primary:hover,
+  .hero-cta-primary:active,
+  .hero-cta-secondary:hover,
+  .hero-cta-secondary:active,
+  .hero-cta-primary:hover .hero-cta-arrow-tr,
+  .hero-cta-secondary:hover .hero-cta-arrow-down {
     transform: none;
   }
 }

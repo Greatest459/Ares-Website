@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useRef, useState } from 'react'
-import { ArrowUpRight, Check, Copy, Minus } from 'lucide-react'
+import { ArrowUpRight, Check, Copy, Minus, X } from 'lucide-react'
 import { toast } from 'sonner'
 import {
   SPONSOR_BENEFITS,
@@ -90,12 +90,6 @@ function InstagramLogo() {
   )
 }
 
-const CUSTOM_MAILTO_HREF = `mailto:${SPONSORSHIP_CONTENT.contactEmail}?subject=${encodeURIComponent(
-  'FTC ARES 23438 — Custom Sponsorship / Material Donation'
-)}&body=${encodeURIComponent(
-  'Hi FTC ARES 23438,\n\nWe would like to propose a custom sponsorship or donate materials / physical items to the team:\n\n- What we would like to offer:\n- Any recognition or perks we would prefer:\n- Tax receipt needed? (Yes / No):\n'
-)}`
-
 const ARES_TOKEN_RE = /(@23438\.ares|Aresftc23438@gmail\.com|ARES|Ares|ares|23438)/g
 
 function renderWithAresFont(text: string) {
@@ -137,18 +131,75 @@ export function SponsorshipSection() {
     try {
       await navigator.clipboard.writeText(SPONSORSHIP_CONTENT.contactEmail)
       setCopiedEmail(true)
-      toast.success('Email copied to clipboard', {
-        id: 'ares-copy-email',
-        description: SPONSORSHIP_CONTENT.contactEmail,
-      })
+      toast.custom(
+        (t) => (
+          <div
+            role="status"
+            aria-live="polite"
+            className="font-author flex items-center gap-3 rounded-full border border-white/[0.12] bg-[#161311]/95 py-2 pr-2.5 pl-2.5 text-sm shadow-[0_18px_40px_-12px_rgba(0,0,0,0.85),0_2px_8px_rgba(0,0,0,0.45)] backdrop-blur-md"
+          >
+            <span
+              aria-hidden="true"
+              className="flex size-6 shrink-0 items-center justify-center rounded-full bg-[#E8833A]/16 text-[#E8833A]"
+            >
+              <Check className="size-3.5" strokeWidth={2.4} />
+            </span>
+            <span className="font-medium text-[#FAF3E8]">Copied</span>
+            <span
+              aria-hidden="true"
+              className="h-3.5 w-px shrink-0 bg-white/[0.12]"
+            />
+            <span className="text-[#C7BCAE]">
+              {SPONSORSHIP_CONTENT.contactEmail}
+            </span>
+            <button
+              type="button"
+              onClick={() => toast.dismiss(t)}
+              aria-label="Dismiss notification"
+              className="ml-0.5 flex size-6 shrink-0 cursor-pointer items-center justify-center rounded-full text-[#9C9084] transition-colors hover:bg-white/[0.08] hover:text-[#FAF3E8]"
+            >
+              <X className="size-3.5" strokeWidth={2} />
+            </button>
+          </div>
+        ),
+        {
+          id: 'ares-copy-email',
+          duration: 2800,
+        }
+      )
       copyTimerRef.current = window.setTimeout(() => {
         setCopiedEmail(false)
         copyTimerRef.current = null
       }, 2000)
     } catch {
-      toast.info(`Email us at ${SPONSORSHIP_CONTENT.contactEmail}`, {
-        id: 'ares-copy-email',
-      })
+      toast.custom(
+        (t) => (
+          <div
+            role="status"
+            aria-live="polite"
+            className="font-author flex items-center gap-3 rounded-full border border-white/[0.12] bg-[#161311]/95 py-2 pr-2.5 pl-4 text-sm shadow-[0_18px_40px_-12px_rgba(0,0,0,0.85),0_2px_8px_rgba(0,0,0,0.45)] backdrop-blur-md"
+          >
+            <span className="text-[#C7BCAE]">
+              Email us at{' '}
+              <span className="font-medium text-[#FAF3E8]">
+                {SPONSORSHIP_CONTENT.contactEmail}
+              </span>
+            </span>
+            <button
+              type="button"
+              onClick={() => toast.dismiss(t)}
+              aria-label="Dismiss notification"
+              className="flex size-6 shrink-0 cursor-pointer items-center justify-center rounded-full text-[#9C9084] transition-colors hover:bg-white/[0.08] hover:text-[#FAF3E8]"
+            >
+              <X className="size-3.5" strokeWidth={2} />
+            </button>
+          </div>
+        ),
+        {
+          id: 'ares-copy-email',
+          duration: 3500,
+        }
+      )
     }
   }, [])
 
@@ -225,13 +276,10 @@ export function SponsorshipSection() {
 
         {/* Band 2: Clean Flat 4-Column Sponsorship Packages (zero gradients, zero card hover motion) */}
         <div className="flex flex-col gap-6">
-          <div className="flex flex-col gap-2 sm:flex-row sm:items-end sm:justify-between">
+          <div>
             <h3 className="font-greek text-2xl font-bold tracking-[0.03em] text-[#FAF3E8] sm:text-3xl">
               {SPONSORSHIP_CONTENT.tableHeading}
             </h3>
-            <p className="max-w-[50ch] text-sm leading-relaxed text-[#9C9084] sm:text-right">
-              {SPONSORSHIP_CONTENT.tableSubheading}
-            </p>
           </div>
 
           <div className="grid grid-cols-1 gap-4 md:grid-cols-2 xl:grid-cols-4">
@@ -254,8 +302,6 @@ export function SponsorshipSection() {
                   </h4>
                 </div>
 
-                <p className="mt-1 text-xs text-[#9C9084]">{tier.tagline}</p>
-
                 <p className="font-author mt-5 text-[30px] font-semibold leading-none tracking-[-0.02em] tabular-nums text-[#FAF3E8]">
                   {tier.priceRange}
                 </p>
@@ -270,13 +316,6 @@ export function SponsorshipSection() {
                     <dt className="text-[#9C9084]">Apparel</dt>
                     <dd className="font-medium tabular-nums text-[#FAF3E8]">
                       {tier.apparelSpace}
-                    </dd>
-                  </div>
-
-                  <div className="flex items-baseline justify-between gap-4">
-                    <dt className="text-[#9C9084]">Banner</dt>
-                    <dd className="font-medium tabular-nums text-[#FAF3E8]">
-                      {tier.bannerSpace}
                     </dd>
                   </div>
 
@@ -326,13 +365,13 @@ export function SponsorshipSection() {
 
         {/* Band 3: Support Our Team! + Real Candid Workshop Photo + Direct Contact */}
         <div className="ares-sponsorship-card grid grid-cols-1 overflow-hidden lg:grid-cols-12">
-          {/* Left: Candid team photo carrying real warmth & color */}
+          {/* Left: Full robotics team group photo */}
           <div className="relative min-h-[240px] bg-[#1A1614] lg:col-span-4 lg:min-h-0">
             <img
-              src="/images/engineer-working.jpg"
-              alt="FTC ARES 23438 students working on the competition robot in the pit"
-              width={1600}
-              height={1200}
+              src="/images/support-team-group.jpg"
+              alt="FTC ARES 23438 and robotics teammates posing together in the gym"
+              width={2000}
+              height={1500}
               loading="lazy"
               decoding="async"
               className="h-full w-full object-cover object-center"
@@ -355,13 +394,32 @@ export function SponsorshipSection() {
             </div>
 
             <div>
-              <a
-                href={CUSTOM_MAILTO_HREF}
-                className="ares-touch-btn inline-flex min-h-[44px] items-center justify-center gap-2 rounded-lg bg-[#E85D26] px-5 py-2.5 text-sm font-medium text-[#FFFDF8] hover:bg-[#D44E1B]"
+              <button
+                type="button"
+                onClick={() => void copyTeamEmail()}
+                className="ares-touch-btn inline-flex min-h-[44px] cursor-pointer items-center justify-center gap-2 rounded-lg bg-[#E85D26] px-5 py-2.5 text-sm font-medium text-[#FFFDF8] hover:bg-[#D44E1B]"
               >
-                <span>Send a custom offer email</span>
-                <ArrowUpRight className="size-4 shrink-0" aria-hidden="true" />
-              </a>
+                <span>
+                  {copiedEmail
+                    ? 'Email copied!'
+                    : 'Send a custom offer email'}
+                </span>
+                <span
+                  className="icon-morph size-4 shrink-0"
+                  aria-hidden="true"
+                >
+                  <Copy
+                    className="icon-morph-layer absolute size-4"
+                    data-visible={!copiedEmail}
+                    strokeWidth={1.75}
+                  />
+                  <Check
+                    className="icon-morph-layer absolute size-4"
+                    data-visible={copiedEmail}
+                    strokeWidth={2.2}
+                  />
+                </span>
+              </button>
             </div>
           </div>
 

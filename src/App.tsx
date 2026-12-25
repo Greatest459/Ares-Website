@@ -118,13 +118,9 @@ export default function App() {
       <Toaster
         theme="dark"
         position="bottom-center"
+        offset={24}
         toastOptions={{
-          style: {
-            borderRadius: '0px',
-            border: '1px solid var(--border-gold)',
-            background: 'var(--bg-elevated)',
-            color: 'var(--ink-primary)',
-          },
+          unstyled: true,
         }}
       />
     </div>

@@ -9,7 +9,8 @@ export type TeamRole =
   | 'Engineer'
   | 'Programmer'
   | 'Documenter'
-  | 'Outreach';
+  | 'Outreach'
+  | 'Shadow';
 
 export interface TeamMember {
   id: string;
@@ -134,6 +135,18 @@ export const TEAM_MEMBERS: TeamMember[] = [
     roles: ['Engineer', 'Documenter'],
     image: '/images/team/cyrus-lam.png',
   },
+  {
+    id: 'andy-chen',
+    name: 'Andy Chen',
+    roles: ['Shadow'],
+    image: '/images/team/andy-chen.png',
+  },
+  {
+    id: 'john-samaan',
+    name: 'John Samaan',
+    roles: ['Shadow'],
+    image: '/images/team/john-samaan.png',
+  },
 ];
 
 export type SponsorBenefitIcon =
@@ -162,7 +175,6 @@ export interface SponsorshipTier {
   featured?: boolean;
   apparelSpace: string;
   socialMediaPost: string;
-  bannerSpace: string;
   websiteSpace: string;
   robotSticker: boolean;
 }
@@ -179,12 +191,6 @@ export const SPONSOR_BENEFITS: SponsorBenefit[] = [
     icon: 'social',
     title: 'Social Media Promotion',
     description: 'Promotional sponsor features shared on @23438.ares.',
-  },
-  {
-    id: 'banner',
-    icon: 'banner',
-    title: 'Team Banner Placement',
-    description: 'Your logo displayed on our pit banner at competitions.',
   },
   {
     id: 'apparel',
@@ -215,7 +221,6 @@ export const SPONSORSHIP_TIERS: SponsorshipTier[] = [
     accentColor: '#E09664',
     apparelSpace: '2" × 2"',
     socialMediaPost: 'Logo in sponsors post',
-    bannerSpace: '4" × 4"',
     websiteSpace: 'Small logo',
     robotSticker: false,
   },
@@ -227,7 +232,6 @@ export const SPONSORSHIP_TIERS: SponsorshipTier[] = [
     accentColor: '#DDD7CE',
     apparelSpace: '3" × 3"',
     socialMediaPost: 'Dedicated slide in sponsors post',
-    bannerSpace: '6" × 6"',
     websiteSpace: 'Medium logo',
     robotSticker: true,
   },
@@ -240,7 +244,6 @@ export const SPONSORSHIP_TIERS: SponsorshipTier[] = [
     featured: true,
     apparelSpace: '4" × 4"',
     socialMediaPost: 'Dedicated post',
-    bannerSpace: '8" × 8"',
     websiteSpace: 'Large logo',
     robotSticker: true,
   },
@@ -252,7 +255,6 @@ export const SPONSORSHIP_TIERS: SponsorshipTier[] = [
     accentColor: '#FAF3E8',
     apparelSpace: '5" × 5"',
     socialMediaPost: 'Dedicated post + video',
-    bannerSpace: '10" × 10"',
     websiteSpace: 'Logo + company description',
     robotSticker: true,
   },
