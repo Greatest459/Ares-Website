@@ -5,6 +5,7 @@ export interface NavSection {
 
 export type TeamRole =
   | 'Captain'
+  | 'Creator of this Website'
   | 'Engineer'
   | 'Programmer'
   | 'Documenter'
@@ -52,7 +53,7 @@ export const TEAM_MEMBERS: TeamMember[] = [
   {
     id: 'emir-seytgaziyev',
     name: 'Emir Seytgaziyev',
-    roles: ['Captain'],
+    roles: ['Captain', 'Creator of this Website'],
     image: '/images/team/emir-seytgaziyev.png',
   },
   {
