@@ -171,7 +171,7 @@ export const SPONSOR_BENEFITS: SponsorBenefit[] = [
   {
     id: 'tax-receipt',
     icon: 'receipt',
-    title: 'Tax Receipt Provided*',
+    title: 'Tax Receipt Provided',
     description: 'Official donation receipt provided upon request by email.',
   },
   {
@@ -257,6 +257,32 @@ export const SPONSORSHIP_TIERS: SponsorshipTier[] = [
     robotSticker: true,
   },
 ];
+
+export interface DotGridWaveConfig {
+  colors: [string, string];
+  bg: string;
+  bgAlpha: number;
+  spacing: number;
+  dotSize: number;
+  waveScale: number;
+  waveSpeed: number;
+  angle: number;
+  falloff: number;
+  mouse: number;
+}
+
+export const SPONSORSHIP_DOT_WAVE_CONFIG: DotGridWaveConfig = {
+  colors: ['#FF8700', '#EE0E0E'],
+  bg: '#000000',
+  bgAlpha: 1,
+  spacing: 0.52,
+  dotSize: 0.64,
+  waveScale: 1.41,
+  waveSpeed: 0.69,
+  angle: 315,
+  falloff: 0.52,
+  mouse: 0.21,
+};
 
 /**
  * Editable Sponsorship section copy & contact channels.

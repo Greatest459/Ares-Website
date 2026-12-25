@@ -616,122 +616,42 @@
   }
 }
 
-/* Redesigned Sponsorships Section Surfaces & Micro-Interactions */
-.ares-sponsor-stage {
-  background-color: #0b0807;
-  background-image:
-    radial-gradient(
-      ellipse 70% 34% at 50% 0%,
-      rgba(255, 92, 28, 0.085) 0%,
-      rgba(255, 51, 34, 0.03) 48%,
-      transparent 78%
-    );
+/* Unslopped Sponsorships Surfaces (flat warm-charcoal neutral ramp, zero gradients/glows) */
+.ares-sponsorship-surface {
+  background-color: #0e0c0b;
 }
 
-.ares-tier-card {
-  position: relative;
-  border-radius: 14px;
-  border: 1px solid rgba(255, 255, 255, 0.09);
-  background-color: #120e0c;
-  box-shadow:
-    0 20px 44px -22px rgba(0, 0, 0, 0.85),
-    inset 0 1px 0 rgba(255, 255, 255, 0.06);
-  transition:
-    transform 200ms var(--ease-out),
-    border-color 180ms ease,
-    box-shadow 200ms var(--ease-out);
-}
-
-.ares-tier-card-bronze {
-  background-image: radial-gradient(
-    ellipse 110% 42% at 50% 0%,
-    rgba(214, 136, 86, 0.14) 0%,
-    transparent 70%
-  );
-}
-
-.ares-tier-card-silver {
-  background-image: radial-gradient(
-    ellipse 110% 42% at 50% 0%,
-    rgba(221, 215, 206, 0.12) 0%,
-    transparent 70%
-  );
-}
-
-.ares-tier-card-gold {
-  border-color: rgba(255, 208, 38, 0.34);
-  background-color: #17110d;
-  background-image: radial-gradient(
-    ellipse 115% 48% at 50% 0%,
-    rgba(255, 208, 38, 0.18) 0%,
-    rgba(255, 107, 26, 0.05) 55%,
-    transparent 78%
-  );
-  box-shadow:
-    0 24px 52px -20px rgba(0, 0, 0, 0.9),
-    inset 0 1px 0 rgba(255, 216, 77, 0.24);
-}
-
-.ares-tier-card-diamond {
-  border-color: rgba(255, 107, 26, 0.26);
-  background-color: #140e0d;
-  background-image: radial-gradient(
-    ellipse 115% 48% at 50% 0%,
-    rgba(255, 64, 34, 0.17) 0%,
-    rgba(255, 174, 38, 0.07) 52%,
-    transparent 76%
-  );
-  box-shadow:
-    0 24px 52px -20px rgba(0, 0, 0, 0.9),
-    inset 0 1px 0 rgba(255, 160, 80, 0.18);
-}
-
-.ares-custom-banner {
-  border-radius: 16px;
-  border: 1px solid rgba(255, 168, 64, 0.24);
-  background-color: #130e0c;
-  background-image: radial-gradient(
-    ellipse 64% 85% at 0% 0%,
-    rgba(255, 107, 26, 0.12) 0%,
-    rgba(255, 51, 34, 0.04) 48%,
-    transparent 74%
-  );
-  box-shadow:
-    0 24px 54px -24px rgba(0, 0, 0, 0.88),
-    inset 0 1px 0 rgba(255, 208, 38, 0.12);
+.ares-sponsorship-card {
+  border-radius: 12px;
+  border: 1px solid rgba(250, 243, 232, 0.1);
+  background-color: #151210;
 }
 
 .ares-touch-btn {
   touch-action: manipulation;
   transition:
-    transform 140ms var(--ease-out),
-    background-color 160ms ease,
-    border-color 160ms ease,
-    color 160ms ease;
+    transform 120ms var(--ease-out),
+    background-color 140ms ease,
+    border-color 140ms ease,
+    color 140ms ease;
 }
 
 .ares-touch-btn:active {
-  transform: scale(0.975);
+  transform: scale(0.98);
+}
+
+.ares-contact-row {
+  touch-action: manipulation;
+  transition: background-color 140ms ease;
 }
 
 @media (hover: hover) and (pointer: fine) {
-  .ares-tier-card:hover {
-    transform: translate3d(0, -3px, 0);
-    border-color: rgba(255, 208, 38, 0.36);
-  }
-
-  .ares-tier-card-gold:hover {
-    border-color: rgba(255, 208, 38, 0.58);
-  }
-
-  .ares-tier-card-diamond:hover {
-    border-color: rgba(255, 118, 48, 0.5);
+  .ares-contact-row:hover {
+    background-color: rgba(250, 243, 232, 0.03);
   }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .ares-tier-card,
-  .ares-tier-card:hover,
   .ares-touch-btn:active {
     transform: none;
   }
